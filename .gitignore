@@ -1,0 +1,19 @@
+# Build artifacts
+build/
+archive/
+*.app
+*.swiftmodule
+*.swiftdoc
+*.dSYM
+*.dSYM.zip
+
+# macOS
+.DS_Store
+
+# Editors / assistants
+.claude/
+.vscode/
+.idea/
+
+# Logs
+*.log
